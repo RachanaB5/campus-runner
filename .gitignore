@@ -1,0 +1,58 @@
+# Agents / GitHub Copilot config
+.agents/
+.github/skills/
+
+# Reference files
+reference/
+backend/.env.example
+
+# One-off / generated docs
+GITHUB_CONFIG.md
+docs/
+
+# One-off backend scripts
+backend/fix_db.py
+backend/init_db.py
+backend/create_admin.py
+backend/run.sh
+backend/setup.sh
+setup.sh
+setup.bat
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+.pytest_cache/
+htmlcov/
+*.log
+
+# Database
+*.db
+instance/
+
+# Environment
+.env
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# Docker
+.dockerignore
+
+# Generated files
+invoices/
+
+# OS
+.DS_Store
+*.textClipping
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+.amazonq/
